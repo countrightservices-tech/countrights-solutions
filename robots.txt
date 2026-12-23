@@ -1,0 +1,54 @@
+# CountRights robots.txt — open to search engines AND AI answer engines
+# Traditional search
+User-agent: *
+Allow: /
+
+# Explicit welcome for AI crawlers (AEO/GEO): we WANT to be cited by answer engines
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+# Do not index internal scripts
+Disallow: /assets/js/
+Allow: /assets/js/custom.js
+Disallow: /vendor/
+
+Sitemap: https://countrights.com/sitemap.xml

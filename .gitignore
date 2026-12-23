@@ -1,0 +1,13 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# PrePros config (dev artifact, intentionally removed)
+prepros-6.config
+
+# Logs
+*.log
